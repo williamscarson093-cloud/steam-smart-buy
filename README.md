@@ -4,6 +4,14 @@ My app helps gamers on a budget decide which Steam game to buy by comparing game
 
 > A course project for **MIST 4600: Computer Programming in Business** at the University of Georgia's Terry College of Business (Fall 2026).
 
+## Live Web Application
+
+Try Steam Smart Buy online:
+
+[Launch Steam Smart Buy](https://steam-smart-buy.streamlit.app)
+
+The application is deployed using Streamlit Community Cloud.
+
 ## Problem
 
 There are so many games on Steam, and it can be very hard to decide which ones are worth buying. My app helps gamers find games that they can afford with good reviews and deals so they don't waste their money.
