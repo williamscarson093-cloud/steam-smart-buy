@@ -21,7 +21,7 @@ There are so many games on Steam, and it can be very hard to decide which ones a
 My app answers three questions:
 
 1. **Genre and Budget:** Which highly rated games match the gamer's favorite genre and budget?
-2. **Deals:** Which games are on sale right now, and how close are they to their lowest price?
+2. **Deals:** Which games currently have the best available prices and savings compared to the dataset prices?
 3. **Reviews:** Which games have at least 10,000 reviews so we know a lot of people have played and rated them?
 
 ## Data
@@ -30,17 +30,19 @@ The [Steam Games Dataset](https://www.kaggle.com/datasets/artermiloff/steam-game
 
 ## Built with
 
-Python
-pandas
-Google Colab
-CheapShark API (price information)
-ipywidgets (interactive interface)
-GitHub
+- Python
+- pandas
+- Google Colab
+- CheapShark API
+- ipywidgets
+- GitHub
+- Streamlit
+- Streamlit Community Cloud
 
 ## How to run it
 
 1. Open steam_smart_buy.ipynb in Google Colab.
-2. Make sure steam_games.csv is available in Google Drive.
+2. The dataset automatically loads from GitHub.
 3. Run all notebook cells in order.
 4. Select a game genre from the dropdown menu.
 5. Choose a max budget using the slider.
