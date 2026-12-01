@@ -84,9 +84,22 @@ $9.99
 $9.99
 
 0%
+
+These results are from a previous notebook run. Prices may change over time.
 ## AI Use Disclosure
 
-Ai was used for general trouble shooting and help with integrating Cheapshark Api, it also helped me understand errors and helped fix them, But all code was mine.
+AI used: Yes.
+
+Tools used: ChatGPT.
+
+What I asked AI for: Help troubleshooting errors, integrating the CheapShark API, and building the interactive interface.
+
+What I changed or fixed: I Changed all code to work after suggestions from Chatgpt.
+
+What I designed and wrote myself: I did it all myself with only suggestions and troubleshooting errors through ChatGpt
+
+I understand every line of code I am submitting: Yes
+
 ## Author
 
 Carson Williams
